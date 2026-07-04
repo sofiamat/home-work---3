@@ -1,0 +1,36 @@
+.player__list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.player__img {
+  height: 700px;
+  width: 700px;
+  background-color: #eb7e7e;
+  margin: 30px 0;
+  cursor: pointer;
+}
+
+.player__position {
+  /* display: flex;
+  align-items: center; */
+  color: rgb(181, 34, 34);
+}
+
+.show {
+  animation-name: show;
+  animation-duration: 1s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+@keyframes show {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
